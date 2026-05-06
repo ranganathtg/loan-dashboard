@@ -1,0 +1,11 @@
+id,issue_date,loan_status,loan_amount,received_amount,interest_rate,dti,state,term,emp_length,purpose,home_ownership,grade
+1,2021-01-15,Fully Paid,10000,12000,10.5,12.3,CA,36 months,2 years,credit card,RENT,B
+2,2021-02-10,Charged Off,15000,5000,13.2,18.5,TX,60 months,5 years,debt consolidation,MORTGAGE,C
+3,2021-03-05,Current,20000,8000,9.8,10.1,NY,36 months,3 years,home improvement,RENT,A
+4,2021-04-20,Fully Paid,12000,14000,11.2,14.0,FL,36 months,10+ years,small business,OWN,B
+5,2021-05-18,Charged Off,18000,7000,14.5,20.2,CA,60 months,4 years,credit card,MORTGAGE,D
+6,2021-06-11,Current,22000,9000,8.9,9.5,TX,36 months,6 years,debt consolidation,RENT,A
+7,2021-07-25,Fully Paid,16000,18000,10.0,11.8,NY,36 months,7 years,car,OWN,B
+8,2021-08-09,Charged Off,14000,6000,15.1,19.0,FL,60 months,2 years,medical,RENT,C
+9,2021-09-30,Current,25000,10000,9.5,13.2,CA,36 months,8 years,education,MORTGAGE,A
+10,2021-10-12,Fully Paid,13000,15000,10.8,12.7,TX,36 months,1 year,wedding,RENT,B
